@@ -73,7 +73,10 @@ const galleryEl = document.querySelector('.gallery');
 const galleryMarkup = createGalleryMarkup(images);
 renderGallery(galleryEl, galleryMarkup);
 
-GLightbox();
+GLightbox({
+  selector: '.gallery-link',
+  loop: true,
+});
 
 function createCardMarkup({ preview, original, description }) {
   return `
